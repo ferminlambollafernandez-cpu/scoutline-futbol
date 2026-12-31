@@ -1,0 +1,279 @@
+[
+  {
+    "id": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "club": "Liverpool",
+    "nationality": "Países Bajos",
+    "position": "DEF",
+    "role": "DFC",
+    "birthDate": "1991-07-08",
+    "heightCm": 193,
+    "foot": "derecho",
+    "ovr": 88,
+    "pot": 88,
+    "outsideFC": false,
+    "stats": {
+      "pace": 70,
+      "shooting": 60,
+      "passing": 72,
+      "dribbling": 70,
+      "defending": 89,
+      "physical": 85
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 77,
+        "Regate": 70,
+        "Pase corto": 80,
+        "Pase largo": 83,
+        "Centros": 53,
+        "Finalización": 52,
+        "Potencia de tiro": 81,
+        "Tiro lejano": 64,
+        "Cabeceo": 91,
+        "Entradas": 90
+      },
+      "physical": {
+        "Aceleración": 66,
+        "Velocidad": 73,
+        "Agilidad": 47,
+        "Equilibrio": 45,
+        "Resistencia": 73,
+        "Fuerza": 92,
+        "Salto": 90
+      },
+      "mental": {
+        "Visión": 70,
+        "Anticipación": 88,
+        "Reacciones": 88,
+        "Compostura": 87,
+        "Posicionamiento": 80,
+        "Decisiones": 88,
+        "Agresividad": 80
+      }
+    }
+  },
+  {
+    "id": "alisson",
+    "name": "Alisson",
+    "club": "Liverpool",
+    "nationality": "Brasil",
+    "position": "POR",
+    "role": "POR",
+    "birthDate": "1992-10-02",
+    "heightCm": 191,
+    "foot": "derecho",
+    "ovr": 87,
+    "pot": 87,
+    "outsideFC": false,
+    "stats": {
+      "pace": 55,
+      "shooting": 20,
+      "passing": 65,
+      "dribbling": 35,
+      "defending": 25,
+      "physical": 78
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 42,
+        "Regate": 27,
+        "Pase corto": 60,
+        "Pase largo": 58,
+        "Centros": 17,
+        "Finalización": 13,
+        "Potencia de tiro": 62,
+        "Tiro lejano": 14,
+        "Cabeceo": 29,
+        "Entradas": 19
+      },
+      "physical": {
+        "Aceleración": 50,
+        "Velocidad": 49,
+        "Agilidad": 40,
+        "Equilibrio": 37,
+        "Resistencia": 32,
+        "Fuerza": 78,
+        "Salto": 79
+      },
+      "mental": {
+        "Visión": 66,
+        "Anticipación": 60,
+        "Reacciones": 83,
+        "Compostura": 66,
+        "Posicionamiento": 85,
+        "Decisiones": 80,
+        "Agresividad": 27
+      },
+      "goalkeeping": {
+        "Estirada": 85,
+        "Blocaje": 87,
+        "Saque": 82,
+        "Colocación": 86,
+        "Reflejos": 86
+      }
+    }
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "club": "Manchester City",
+    "nationality": "España",
+    "position": "MED",
+    "role": "MCD",
+    "birthDate": "1996-06-22",
+    "heightCm": 191,
+    "foot": "derecho",
+    "ovr": 90,
+    "pot": 90,
+    "outsideFC": false,
+    "stats": {
+      "pace": 62,
+      "shooting": 78,
+      "passing": 86,
+      "dribbling": 81,
+      "defending": 85,
+      "physical": 81
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 90,
+        "Regate": 80,
+        "Pase corto": 93,
+        "Pase largo": 91,
+        "Centros": 79,
+        "Finalización": 74,
+        "Potencia de tiro": 88,
+        "Tiro lejano": 86,
+        "Cabeceo": 79,
+        "Entradas": 88
+      },
+      "physical": {
+        "Aceleración": 61,
+        "Velocidad": 62,
+        "Agilidad": 55,
+        "Equilibrio": 60,
+        "Resistencia": 81,
+        "Fuerza": 80,
+        "Salto": 80
+      },
+      "mental": {
+        "Visión": 85,
+        "Anticipación": 84,
+        "Reacciones": 92,
+        "Compostura": 93,
+        "Posicionamiento": 72,
+        "Decisiones": 92,
+        "Agresividad": 85
+      }
+    }
+  },
+  {
+    "id": "kadu-sousa",
+    "name": "Kadu Sousa",
+    "club": "Goiás",
+    "nationality": "Brasil",
+    "position": "DEL",
+    "role": "EI",
+    "birthDate": "2002-03-03",
+    "heightCm": 178,
+    "foot": "derecho",
+    "ovr": 68,
+    "pot": 78,
+    "outsideFC": true,
+    "stats": {
+      "pace": 83,
+      "shooting": 69,
+      "passing": 63,
+      "dribbling": 75,
+      "defending": 35,
+      "physical": 62
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 72,
+        "Regate": 75,
+        "Pase corto": 66,
+        "Pase largo": 53,
+        "Centros": 62,
+        "Finalización": 71,
+        "Potencia de tiro": 70,
+        "Tiro lejano": 62,
+        "Cabeceo": 49,
+        "Entradas": 33
+      },
+      "physical": {
+        "Aceleración": 85,
+        "Velocidad": 81,
+        "Agilidad": 77,
+        "Equilibrio": 69,
+        "Resistencia": 70,
+        "Fuerza": 58,
+        "Salto": 62
+      },
+      "mental": {
+        "Visión": 60,
+        "Anticipación": 40,
+        "Reacciones": 69,
+        "Compostura": 61,
+        "Posicionamiento": 72,
+        "Decisiones": 64,
+        "Agresividad": 56
+      }
+    }
+  },
+  {
+    "id": "hygor",
+    "name": "Hygor",
+    "club": "Botafogo-SP",
+    "nationality": "Brasil",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1992-08-13",
+    "heightCm": 183,
+    "foot": "derecho",
+    "ovr": 67,
+    "pot": 67,
+    "outsideFC": true,
+    "stats": {
+      "pace": 63,
+      "shooting": 72,
+      "passing": 56,
+      "dribbling": 60,
+      "defending": 28,
+      "physical": 72
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 65,
+        "Regate": 58,
+        "Pase corto": 55,
+        "Pase largo": 46,
+        "Centros": 42,
+        "Finalización": 76,
+        "Potencia de tiro": 74,
+        "Tiro lejano": 61,
+        "Cabeceo": 75,
+        "Entradas": 26
+      },
+      "physical": {
+        "Aceleración": 64,
+        "Velocidad": 62,
+        "Agilidad": 55,
+        "Equilibrio": 60,
+        "Resistencia": 66,
+        "Fuerza": 74,
+        "Salto": 76
+      },
+      "mental": {
+        "Visión": 49,
+        "Anticipación": 28,
+        "Reacciones": 63,
+        "Compostura": 65,
+        "Posicionamiento": 75,
+        "Decisiones": 60,
+        "Agresividad": 67
+      }
+    }
+  }
+]
