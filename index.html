@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>Scoutline | Base de jugadores</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Cabecera de marca -->
+  <header class="topbar"><div class="shell nav">
+    <a class="brand" href="#inicio" aria-label="Scoutline, inicio"><span class="logo" aria-hidden="true">S</span> SCOUTLINE</a>
+    <span class="nav-label"><span class="live-dot"></span> BASE DE JUGADORES</span>
+  </div></header>
+  <main class="shell" id="inicio">
+    <!-- Portada y resumen calculado desde el JSON -->
+    <section class="hero" aria-labelledby="title">
+      <div class="pitch" aria-hidden="true"></div>
+      <div class="hero-content"><p class="eyebrow">◈ &nbsp; CENTRO DE SCOUTING</p>
+        <h1 id="title">Explora jugadores<span>.</span></h1>
+        <p class="intro">Busca talentos, compara atributos y descubre perfiles fuera del radar.</p>
+      </div>
+      <div class="hero-stats" aria-label="Resumen de la base">
+        <div><strong id="total">—</strong><span>Jugadores</span></div>
+        <div><strong id="outside">—</strong><span>Fuera de FC*</span></div>
+      </div>
+    </section>
+    <div class="workspace">
+      <!-- Los controles se aplican inmediatamente al catálogo -->
+      <aside class="filters" aria-label="Filtros de jugadores">
+        <div class="section-head"><h2>Filtros</h2><button id="reset" class="text-button" type="button">Limpiar</button></div>
+        <label for="search">Buscar</label>
+        <input id="search" type="search" placeholder="Nombre, club o país" autocomplete="off">
+        <label for="position">Posición</label>
+        <select id="position"><option value="">Todas las posiciones</option><option value="POR">Portero</option><option value="DEF">Defensa</option><option value="MED">Centrocampista</option><option value="DEL">Delantero</option></select>
+        <fieldset><legend>Media general (OVR)</legend><div class="range-inputs"><input id="ovr-min" type="number" min="0" max="99" value="0" aria-label="OVR mínimo"><span>—</span><input id="ovr-max" type="number" min="0" max="99" value="99" aria-label="OVR máximo"></div></fieldset>
+        <fieldset><legend>Potencial (POT)</legend><div class="range-inputs"><input id="pot-min" type="number" min="0" max="99" value="0" aria-label="POT mínimo"><span>—</span><input id="pot-max" type="number" min="0" max="99" value="99" aria-label="POT máximo"></div></fieldset>
+        <label class="check"><input id="only-outside" type="checkbox"> <span>Solo no incluidos en FC*</span></label>
+        <p class="hint">* Estado editorial provisional. Consulta la ficha para ver su alcance.</p>
+      </aside>
+      <section class="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-head"><div><p class="eyebrow">DIRECTORIO</p><h2 id="catalog-title">Jugadores</h2></div>
+          <label class="sort">Ordenar <select id="sort"><option value="ovr">Mayor OVR</option><option value="pot">Mayor POT</option><option value="name">Nombre</option></select></label>
+        </div>
+        <p id="count" class="count" role="status" aria-live="polite">Cargando jugadores…</p>
+        <div id="players" class="cards"></div>
+      </section>
+    </div>
+    <footer>SCOUTLINE <span>· Proyecto independiente · Valoraciones orientativas</span></footer>
+  </main>
+  <!-- El diálogo nativo gestiona el foco y la tecla Escape -->
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-inner"><button id="close" class="close" type="button" aria-label="Cerrar ficha">×</button><div id="detail-content"></div></div></dialog>
+</body>
+</html>
