@@ -37,7 +37,9 @@ function card(p) {
   rating.append(el('small','','OVR'));
   top.append(rating, el('span','position',p.position));
   button.append(top, portrait(), el('h3','',p.name), el('p','club',p.club + ' · ' + p.nationality));
-  button.append(el('span','badge' + (p.outsideFC ? '' : ' neutral'), p.outsideFC ? 'Fuera de FC*' : 'En FC'));
+  button.append(el('span','badge' + (p.outsideFC ? '' : ' neutral'),
+    p.outsideFC === true ? 'Fuera de FC*' : p.outsideFC === false ? 'En FC' : 'FC sin verificar'));
+  button.append(el('span','club',p.league || 'Liga sin indicar'));
   const metrics = el('div','metrics');
   Object.entries(labels).forEach(([key,label]) => {
     const row = el('span','metric');
@@ -55,15 +57,28 @@ function showDetail(p) {
   content.replaceChildren();
   const header = el('div','detail-header');
   const title = el('div');
-  title.append(el('p','eyebrow',p.position + ' · FICHA DE JUGADOR'));
+  title.append(el('p','eyebrow',p.position + ' · ' + (p.role || 'FICHA DE JUGADOR')));
   const h = el('h2','',p.name); h.id = 'detail-title';
   title.append(h,el('p','club',p.club + ' · ' + p.nationality));
   header.append(portrait(),title);
   const facts = el('div','facts');
-  ['OVR ' + p.ovr,'POT ' + p.pot,age(p.birthDate) + ' años',p.heightCm + ' cm','Pie ' + p.foot].forEach(t => facts.append(el('span','',t)));
-  content.append(header,facts,el('p','detail-note',p.outsideFC
+  ['OVR ' + p.ovr,'POT ' + p.pot,p.birthDate ? age(p.birthDate) + ' años' : 'Edad sin dato',
+    p.heightCm ? p.heightCm + ' cm' : 'Altura sin dato',p.foot ? 'Pie ' + p.foot : 'Pie sin dato',
+    p.league || 'Liga sin indicar'].forEach(t => facts.append(el('span','',t)));
+  content.append(header,facts,el('p','detail-note',p.outsideFC === true
     ? 'Fuera de FC*: candidato editorial sin presencia localizada en la consulta de FC 27. Estado pendiente de verificación exhaustiva.'
-    : 'Presencia en FC 27 documentada. Las puntuaciones de esta web son estimaciones editoriales.'));
+    : p.outsideFC === false ? 'Presencia en FC 27 documentada. Las puntuaciones de esta web son estimaciones editoriales.'
+    : 'Presencia en FC 27 sin verificar. Las puntuaciones de esta web son estimaciones editoriales.'));
+  if (p.source && /^https:\/\//.test(p.source)) {
+    const link = el('a','detail-source','Consultar fuente del perfil ↗');
+    link.href = p.source; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    content.append(link);
+  }
+  if (p.fcSource && /^https:\/\//.test(p.fcSource)) {
+    const link = el('a','detail-source',' · Ficha oficial en FC 27 ↗');
+    link.href = p.fcSource; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    content.append(link);
+  }
   Object.entries(groups).forEach(([key,label]) => {
     const values = p.attributes[key];
     if (!values || !Object.keys(values).length) return;
@@ -89,10 +104,12 @@ function bound(id, fallback) {
 function render() {
   const query = normalize($('search').value.trim());
   const pos = $('position').value;
+  const league = $('league').value;
   const result = players.filter(p =>
     (!query || normalize([p.name,p.club,p.nationality].join(' ')).includes(query)) &&
     (!pos || p.position === pos) &&
-    (!$('only-outside').checked || p.outsideFC) &&
+    (!league || p.league === league) &&
+    (!$('only-outside').checked || p.outsideFC === true) &&
     p.ovr >= bound('ovr-min',0) && p.ovr <= bound('ovr-max',99) &&
     p.pot >= bound('pot-min',0) && p.pot <= bound('pot-max',99)
   );
@@ -103,11 +120,11 @@ function render() {
   $('players').replaceChildren(...(result.length ? result.map(card) :
     [el('p','empty','No hay jugadores que coincidan. Prueba a cambiar los filtros.')]));
 }
-['search','position','ovr-min','ovr-max','pot-min','pot-max','only-outside','sort'].forEach(id => {
+['search','position','league','ovr-min','ovr-max','pot-min','pot-max','only-outside','sort'].forEach(id => {
   $(id).addEventListener('input',render);
 });
 $('reset').addEventListener('click', () => {
-  $('search').value = ''; $('position').value = ''; $('only-outside').checked = false;
+  $('search').value = ''; $('position').value = ''; $('league').value = ''; $('only-outside').checked = false;
   ['ovr-min','pot-min'].forEach(id => $(id).value = 0);
   ['ovr-max','pot-max'].forEach(id => $(id).value = 99);
   $('sort').value = 'ovr'; render();
@@ -126,8 +143,12 @@ fetch('./players.json').then(response => {
 }).then(data => {
   if (!Array.isArray(data)) throw new Error('Formato inválido');
   players = data;
+  // Las ligas se obtienen del JSON para admitir nuevas competiciones.
+  [...new Set(players.map(p => p.league).filter(Boolean))].sort((a,b) => a.localeCompare(b,'es')).forEach(league => {
+    const option = el('option','',league); option.value = league; $('league').append(option);
+  });
   $('total').textContent = players.length;
-  $('outside').textContent = players.filter(p => p.outsideFC).length;
+  $('outside').textContent = players.filter(p => p.outsideFC === true).length;
   render();
 }).catch(() => {
   $('count').textContent = 'No se pudo cargar players.json. Comprueba el archivo y abre la web mediante un servidor HTTP.';

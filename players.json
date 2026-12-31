@@ -51,7 +51,9 @@
         "Decisiones": 88,
         "Agresividad": 80
       }
-    }
+    },
+    "league": "Premier League · Inglaterra",
+    "source": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/virgil-van-dijk/203376"
   },
   {
     "id": "alisson",
@@ -112,7 +114,9 @@
         "Colocación": 86,
         "Reflejos": 86
       }
-    }
+    },
+    "league": "Premier League · Inglaterra",
+    "source": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/alisson/212831"
   },
   {
     "id": "rodri",
@@ -166,7 +170,9 @@
         "Decisiones": 92,
         "Agresividad": 85
       }
-    }
+    },
+    "league": "Premier League · Inglaterra",
+    "source": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/rodri/231866"
   },
   {
     "id": "kadu-sousa",
@@ -220,7 +226,9 @@
         "Decisiones": 64,
         "Agresividad": 56
       }
-    }
+    },
+    "league": "Série B · Brasil",
+    "source": "https://www.cbf.com.br/futebol-brasileiro/atletas/campeonato-brasileiro/serie-d/2026/634555"
   },
   {
     "id": "hygor",
@@ -273,6 +281,930 @@
         "Posicionamiento": 75,
         "Decisiones": 60,
         "Agresividad": 67
+      }
+    },
+    "league": "Série B · Brasil",
+    "source": "https://botafogofutebolsa.com.br/essential_grid/hygor/"
+  },
+  {
+    "id": "gaston-olveira",
+    "name": "Gastón Olveira",
+    "club": "Olimpia",
+    "nationality": "Uruguay",
+    "league": "Copa de Primera · Paraguay",
+    "position": "POR",
+    "role": "POR",
+    "birthDate": "1993-04-21",
+    "heightCm": 191,
+    "foot": "derecho",
+    "ovr": 73,
+    "pot": 73,
+    "outsideFC": false,
+    "source": "https://www.apf.org.py/jugadores/gaston-olveira-126374",
+    "fcSource": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/gaston-olveira/254601",
+    "stats": {
+      "pace": 50,
+      "shooting": 20,
+      "passing": 55,
+      "dribbling": 35,
+      "defending": 25,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 55,
+        "Regate": 46,
+        "Pase corto": 56,
+        "Pase largo": 58,
+        "Centros": 48,
+        "Finalización": 28,
+        "Potencia de tiro": 53,
+        "Tiro lejano": 28,
+        "Cabeceo": 43,
+        "Entradas": 28
+      },
+      "physical": {
+        "Aceleración": 48,
+        "Velocidad": 49,
+        "Agilidad": 57,
+        "Equilibrio": 55,
+        "Resistencia": 60,
+        "Fuerza": 75,
+        "Salto": 77
+      },
+      "mental": {
+        "Visión": 63,
+        "Anticipación": 73,
+        "Reacciones": 78,
+        "Compostura": 74,
+        "Posicionamiento": 76,
+        "Decisiones": 72,
+        "Agresividad": 57
+      },
+      "goalkeeping": {
+        "Estirada": 72,
+        "Blocaje": 73,
+        "Saque": 67,
+        "Colocación": 71,
+        "Reflejos": 74
+      }
+    }
+  },
+  {
+    "id": "mateo-gamarra",
+    "name": "Mateo Gamarra",
+    "club": "Olimpia",
+    "nationality": "Paraguay",
+    "league": "Copa de Primera · Paraguay",
+    "position": "DEF",
+    "role": "DFC",
+    "birthDate": "2000-10-20",
+    "heightCm": 180,
+    "foot": "izquierdo",
+    "ovr": 72,
+    "pot": 77,
+    "outsideFC": false,
+    "source": "https://www.apf.org.py/jugadores/mateo-gamarra-141458",
+    "fcSource": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/mateo-gamarra/260027",
+    "stats": {
+      "pace": 66,
+      "shooting": 48,
+      "passing": 69,
+      "dribbling": 65,
+      "defending": 79,
+      "physical": 74
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 69,
+        "Regate": 64,
+        "Pase corto": 69,
+        "Pase largo": 66,
+        "Centros": 60,
+        "Finalización": 44,
+        "Potencia de tiro": 62,
+        "Tiro lejano": 47,
+        "Cabeceo": 79,
+        "Entradas": 80
+      },
+      "physical": {
+        "Aceleración": 67,
+        "Velocidad": 66,
+        "Agilidad": 60,
+        "Equilibrio": 61,
+        "Resistencia": 73,
+        "Fuerza": 80,
+        "Salto": 79
+      },
+      "mental": {
+        "Visión": 67,
+        "Anticipación": 80,
+        "Reacciones": 75,
+        "Compostura": 73,
+        "Posicionamiento": 80,
+        "Decisiones": 74,
+        "Agresividad": 76
+      }
+    }
+  },
+  {
+    "id": "gabriel-avalos",
+    "name": "Gabriel Ávalos",
+    "club": "Olimpia",
+    "nationality": "Paraguay",
+    "league": "Copa de Primera · Paraguay",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1990-10-12",
+    "heightCm": 191,
+    "foot": "derecho",
+    "ovr": 75,
+    "pot": 75,
+    "outsideFC": null,
+    "source": "https://www.sofascore.com/es-la/football/player/gabriel-avalos/789453",
+    "stats": {
+      "pace": 77,
+      "shooting": 82,
+      "passing": 70,
+      "dribbling": 81,
+      "defending": 45,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 79,
+        "Regate": 81,
+        "Pase corto": 70,
+        "Pase largo": 63,
+        "Centros": 60,
+        "Finalización": 85,
+        "Potencia de tiro": 80,
+        "Tiro lejano": 73,
+        "Cabeceo": 78,
+        "Entradas": 45
+      },
+      "physical": {
+        "Aceleración": 79,
+        "Velocidad": 78,
+        "Agilidad": 76,
+        "Equilibrio": 74,
+        "Resistencia": 70,
+        "Fuerza": 77,
+        "Salto": 76
+      },
+      "mental": {
+        "Visión": 70,
+        "Anticipación": 68,
+        "Reacciones": 77,
+        "Compostura": 78,
+        "Posicionamiento": 81,
+        "Decisiones": 75,
+        "Agresividad": 70
+      }
+    }
+  },
+  {
+    "id": "ignacio-lago",
+    "name": "Ignacio Lago",
+    "club": "Colón",
+    "nationality": "Argentina",
+    "league": "Primera Nacional · Argentina",
+    "position": "MED",
+    "role": "MI / EI",
+    "birthDate": "2002-08-05",
+    "heightCm": 172,
+    "foot": "derecho",
+    "ovr": 67,
+    "pot": 78,
+    "outsideFC": null,
+    "source": "https://www.transfermarkt.com.ar/ignacio-lago/profil/spieler/813459",
+    "stats": {
+      "pace": 70,
+      "shooting": 65,
+      "passing": 75,
+      "dribbling": 72,
+      "defending": 60,
+      "physical": 63
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 73,
+        "Regate": 72,
+        "Pase corto": 76,
+        "Pase largo": 73,
+        "Centros": 64,
+        "Finalización": 59,
+        "Potencia de tiro": 62,
+        "Tiro lejano": 63,
+        "Cabeceo": 47,
+        "Entradas": 59
+      },
+      "physical": {
+        "Aceleración": 68,
+        "Velocidad": 66,
+        "Agilidad": 71,
+        "Equilibrio": 72,
+        "Resistencia": 67,
+        "Fuerza": 59,
+        "Salto": 59
+      },
+      "mental": {
+        "Visión": 76,
+        "Anticipación": 68,
+        "Reacciones": 71,
+        "Compostura": 71,
+        "Posicionamiento": 69,
+        "Decisiones": 72,
+        "Agresividad": 60
+      }
+    }
+  },
+  {
+    "id": "martin-pino",
+    "name": "Martín Pino",
+    "club": "Godoy Cruz",
+    "nationality": "Argentina",
+    "league": "Primera Nacional · Argentina",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1998-03-16",
+    "heightCm": 185,
+    "foot": "derecho",
+    "ovr": 69,
+    "pot": 73,
+    "outsideFC": null,
+    "source": "https://www.sofascore.com/es/football/player/martin-pino/994452",
+    "stats": {
+      "pace": 71,
+      "shooting": 76,
+      "passing": 64,
+      "dribbling": 75,
+      "defending": 39,
+      "physical": 64
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 73,
+        "Regate": 75,
+        "Pase corto": 64,
+        "Pase largo": 57,
+        "Centros": 54,
+        "Finalización": 79,
+        "Potencia de tiro": 74,
+        "Tiro lejano": 67,
+        "Cabeceo": 72,
+        "Entradas": 39
+      },
+      "physical": {
+        "Aceleración": 73,
+        "Velocidad": 72,
+        "Agilidad": 70,
+        "Equilibrio": 68,
+        "Resistencia": 64,
+        "Fuerza": 71,
+        "Salto": 70
+      },
+      "mental": {
+        "Visión": 64,
+        "Anticipación": 62,
+        "Reacciones": 71,
+        "Compostura": 72,
+        "Posicionamiento": 75,
+        "Decisiones": 69,
+        "Agresividad": 64
+      }
+    }
+  },
+  {
+    "id": "franco-posse",
+    "name": "Franco Posse",
+    "club": "Macará",
+    "nationality": "Uruguay",
+    "league": "LigaPro Serie A · Ecuador",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "2000-09-21",
+    "heightCm": 185,
+    "foot": "derecho",
+    "ovr": 74,
+    "pot": 79,
+    "outsideFC": null,
+    "source": "https://www.transfermarkt.es/franco-posse/profil/spieler/873163",
+    "stats": {
+      "pace": 76,
+      "shooting": 81,
+      "passing": 69,
+      "dribbling": 80,
+      "defending": 44,
+      "physical": 69
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 78,
+        "Regate": 80,
+        "Pase corto": 69,
+        "Pase largo": 62,
+        "Centros": 59,
+        "Finalización": 84,
+        "Potencia de tiro": 79,
+        "Tiro lejano": 72,
+        "Cabeceo": 77,
+        "Entradas": 44
+      },
+      "physical": {
+        "Aceleración": 78,
+        "Velocidad": 77,
+        "Agilidad": 75,
+        "Equilibrio": 73,
+        "Resistencia": 69,
+        "Fuerza": 76,
+        "Salto": 75
+      },
+      "mental": {
+        "Visión": 69,
+        "Anticipación": 67,
+        "Reacciones": 76,
+        "Compostura": 77,
+        "Posicionamiento": 80,
+        "Decisiones": 74,
+        "Agresividad": 69
+      }
+    }
+  },
+  {
+    "id": "jose-fajardo",
+    "name": "José Fajardo",
+    "club": "Universidad Católica",
+    "nationality": "Panamá",
+    "league": "LigaPro Serie A · Ecuador",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1993-08-18",
+    "heightCm": 180,
+    "foot": null,
+    "ovr": 73,
+    "pot": 73,
+    "outsideFC": null,
+    "source": "https://www.sofascore.com/es/football/player/jose-fajardo/936184",
+    "stats": {
+      "pace": 75,
+      "shooting": 80,
+      "passing": 68,
+      "dribbling": 79,
+      "defending": 43,
+      "physical": 68
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 77,
+        "Regate": 79,
+        "Pase corto": 68,
+        "Pase largo": 61,
+        "Centros": 58,
+        "Finalización": 83,
+        "Potencia de tiro": 78,
+        "Tiro lejano": 71,
+        "Cabeceo": 76,
+        "Entradas": 43
+      },
+      "physical": {
+        "Aceleración": 77,
+        "Velocidad": 76,
+        "Agilidad": 74,
+        "Equilibrio": 72,
+        "Resistencia": 68,
+        "Fuerza": 75,
+        "Salto": 74
+      },
+      "mental": {
+        "Visión": 68,
+        "Anticipación": 66,
+        "Reacciones": 75,
+        "Compostura": 76,
+        "Posicionamiento": 79,
+        "Decisiones": 73,
+        "Agresividad": 68
+      }
+    }
+  },
+  {
+    "id": "yeison-guzman",
+    "name": "Yeison Guzmán",
+    "club": "América de Cali",
+    "nationality": "Colombia",
+    "league": "Liga BetPlay · Colombia",
+    "position": "MED",
+    "role": "MCO",
+    "birthDate": "1998-03-22",
+    "heightCm": 170,
+    "foot": "derecho",
+    "ovr": 73,
+    "pot": 76,
+    "outsideFC": false,
+    "source": "https://www.americadecali.com/pages/jugador/jeison-guzman",
+    "fcSource": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/yeison-guzman/237982",
+    "stats": {
+      "pace": 76,
+      "shooting": 71,
+      "passing": 81,
+      "dribbling": 78,
+      "defending": 66,
+      "physical": 69
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 79,
+        "Regate": 78,
+        "Pase corto": 82,
+        "Pase largo": 79,
+        "Centros": 70,
+        "Finalización": 65,
+        "Potencia de tiro": 68,
+        "Tiro lejano": 69,
+        "Cabeceo": 53,
+        "Entradas": 65
+      },
+      "physical": {
+        "Aceleración": 74,
+        "Velocidad": 72,
+        "Agilidad": 77,
+        "Equilibrio": 78,
+        "Resistencia": 73,
+        "Fuerza": 65,
+        "Salto": 65
+      },
+      "mental": {
+        "Visión": 82,
+        "Anticipación": 74,
+        "Reacciones": 77,
+        "Compostura": 77,
+        "Posicionamiento": 75,
+        "Decisiones": 78,
+        "Agresividad": 66
+      }
+    }
+  },
+  {
+    "id": "enmerson-batalla",
+    "name": "Enmerson Batalla",
+    "club": "Atlético Bucaramanga",
+    "nationality": "Colombia",
+    "league": "Liga BetPlay · Colombia",
+    "position": "MED",
+    "role": "Extremo / MCO",
+    "birthDate": "2001-06-30",
+    "heightCm": 170,
+    "foot": null,
+    "ovr": 70,
+    "pot": 76,
+    "outsideFC": null,
+    "source": "https://colombia.as.com/resultados/ficha/deportista/enmerson_batalla/50381/",
+    "stats": {
+      "pace": 73,
+      "shooting": 68,
+      "passing": 78,
+      "dribbling": 75,
+      "defending": 63,
+      "physical": 66
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 76,
+        "Regate": 75,
+        "Pase corto": 79,
+        "Pase largo": 76,
+        "Centros": 67,
+        "Finalización": 62,
+        "Potencia de tiro": 65,
+        "Tiro lejano": 66,
+        "Cabeceo": 50,
+        "Entradas": 62
+      },
+      "physical": {
+        "Aceleración": 71,
+        "Velocidad": 69,
+        "Agilidad": 74,
+        "Equilibrio": 75,
+        "Resistencia": 70,
+        "Fuerza": 62,
+        "Salto": 62
+      },
+      "mental": {
+        "Visión": 79,
+        "Anticipación": 71,
+        "Reacciones": 74,
+        "Compostura": 74,
+        "Posicionamiento": 72,
+        "Decisiones": 75,
+        "Agresividad": 63
+      }
+    }
+  },
+  {
+    "id": "eryc-castillo",
+    "name": "Eryc Castillo",
+    "club": "Alianza Lima",
+    "nationality": "Ecuador",
+    "league": "Liga 1 · Perú",
+    "position": "DEL",
+    "role": "EI",
+    "birthDate": "1995-02-05",
+    "heightCm": 177,
+    "foot": null,
+    "ovr": 75,
+    "pot": 75,
+    "outsideFC": null,
+    "source": "https://clubalianzalima.com.pe/futbol-masculino/eryc-castillo/",
+    "stats": {
+      "pace": 77,
+      "shooting": 82,
+      "passing": 70,
+      "dribbling": 81,
+      "defending": 45,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 79,
+        "Regate": 81,
+        "Pase corto": 70,
+        "Pase largo": 63,
+        "Centros": 60,
+        "Finalización": 85,
+        "Potencia de tiro": 80,
+        "Tiro lejano": 73,
+        "Cabeceo": 78,
+        "Entradas": 45
+      },
+      "physical": {
+        "Aceleración": 79,
+        "Velocidad": 78,
+        "Agilidad": 76,
+        "Equilibrio": 74,
+        "Resistencia": 70,
+        "Fuerza": 77,
+        "Salto": 76
+      },
+      "mental": {
+        "Visión": 70,
+        "Anticipación": 68,
+        "Reacciones": 77,
+        "Compostura": 78,
+        "Posicionamiento": 81,
+        "Decisiones": 75,
+        "Agresividad": 70
+      }
+    }
+  },
+  {
+    "id": "carlos-garces",
+    "name": "Carlos Garcés",
+    "club": "Cienciano",
+    "nationality": "Ecuador",
+    "league": "Liga 1 · Perú",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1990-03-01",
+    "heightCm": 186,
+    "foot": null,
+    "ovr": 69,
+    "pot": 69,
+    "outsideFC": null,
+    "source": "https://league.ovacion.pe/player/carlos_garc%C3%A9s",
+    "stats": {
+      "pace": 71,
+      "shooting": 76,
+      "passing": 64,
+      "dribbling": 75,
+      "defending": 39,
+      "physical": 64
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 73,
+        "Regate": 75,
+        "Pase corto": 64,
+        "Pase largo": 57,
+        "Centros": 54,
+        "Finalización": 79,
+        "Potencia de tiro": 74,
+        "Tiro lejano": 67,
+        "Cabeceo": 72,
+        "Entradas": 39
+      },
+      "physical": {
+        "Aceleración": 73,
+        "Velocidad": 72,
+        "Agilidad": 70,
+        "Equilibrio": 68,
+        "Resistencia": 64,
+        "Fuerza": 71,
+        "Salto": 70
+      },
+      "mental": {
+        "Visión": 64,
+        "Anticipación": 62,
+        "Reacciones": 71,
+        "Compostura": 72,
+        "Posicionamiento": 75,
+        "Decisiones": 69,
+        "Agresividad": 64
+      }
+    }
+  },
+  {
+    "id": "aldo-corzo",
+    "name": "Aldo Corzo",
+    "club": "Universitario",
+    "nationality": "Perú",
+    "league": "Liga 1 · Perú",
+    "position": "DEF",
+    "role": "LD",
+    "birthDate": "1989-05-20",
+    "heightCm": 173,
+    "foot": "derecho",
+    "ovr": 71,
+    "pot": 71,
+    "outsideFC": null,
+    "source": "https://universitario.pe/equipos/futbol-masculino/jugador/aldo-corzo",
+    "stats": {
+      "pace": 65,
+      "shooting": 47,
+      "passing": 68,
+      "dribbling": 64,
+      "defending": 78,
+      "physical": 73
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 68,
+        "Regate": 63,
+        "Pase corto": 68,
+        "Pase largo": 65,
+        "Centros": 59,
+        "Finalización": 43,
+        "Potencia de tiro": 61,
+        "Tiro lejano": 46,
+        "Cabeceo": 78,
+        "Entradas": 79
+      },
+      "physical": {
+        "Aceleración": 66,
+        "Velocidad": 65,
+        "Agilidad": 59,
+        "Equilibrio": 60,
+        "Resistencia": 72,
+        "Fuerza": 79,
+        "Salto": 78
+      },
+      "mental": {
+        "Visión": 66,
+        "Anticipación": 79,
+        "Reacciones": 74,
+        "Compostura": 72,
+        "Posicionamiento": 79,
+        "Decisiones": 73,
+        "Agresividad": 75
+      }
+    }
+  },
+  {
+    "id": "enrique-triverio",
+    "name": "Enrique Triverio",
+    "club": "Always Ready",
+    "nationality": "Argentina",
+    "league": "División Profesional · Bolivia",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1988-12-31",
+    "heightCm": 184,
+    "foot": "derecho",
+    "ovr": 73,
+    "pot": 73,
+    "outsideFC": null,
+    "source": "https://www.transfermarkt.es/enrique-triverio/profil/spieler/282265",
+    "stats": {
+      "pace": 75,
+      "shooting": 80,
+      "passing": 68,
+      "dribbling": 79,
+      "defending": 43,
+      "physical": 68
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 77,
+        "Regate": 79,
+        "Pase corto": 68,
+        "Pase largo": 61,
+        "Centros": 58,
+        "Finalización": 83,
+        "Potencia de tiro": 78,
+        "Tiro lejano": 71,
+        "Cabeceo": 76,
+        "Entradas": 43
+      },
+      "physical": {
+        "Aceleración": 77,
+        "Velocidad": 76,
+        "Agilidad": 74,
+        "Equilibrio": 72,
+        "Resistencia": 68,
+        "Fuerza": 75,
+        "Salto": 74
+      },
+      "mental": {
+        "Visión": 68,
+        "Anticipación": 66,
+        "Reacciones": 75,
+        "Compostura": 76,
+        "Posicionamiento": 79,
+        "Decisiones": 73,
+        "Agresividad": 68
+      }
+    }
+  },
+  {
+    "id": "alain-baroja",
+    "name": "Alain Baroja",
+    "club": "Always Ready",
+    "nationality": "Venezuela",
+    "league": "División Profesional · Bolivia",
+    "position": "POR",
+    "role": "POR",
+    "birthDate": "1989-10-23",
+    "heightCm": 184,
+    "foot": "derecho",
+    "ovr": 71,
+    "pot": 71,
+    "outsideFC": null,
+    "source": "https://ligafutve.org/player/alain-baroja/",
+    "stats": {
+      "pace": 50,
+      "shooting": 20,
+      "passing": 55,
+      "dribbling": 35,
+      "defending": 25,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 53,
+        "Regate": 44,
+        "Pase corto": 54,
+        "Pase largo": 56,
+        "Centros": 46,
+        "Finalización": 26,
+        "Potencia de tiro": 51,
+        "Tiro lejano": 26,
+        "Cabeceo": 41,
+        "Entradas": 26
+      },
+      "physical": {
+        "Aceleración": 46,
+        "Velocidad": 47,
+        "Agilidad": 55,
+        "Equilibrio": 53,
+        "Resistencia": 58,
+        "Fuerza": 73,
+        "Salto": 75
+      },
+      "mental": {
+        "Visión": 61,
+        "Anticipación": 71,
+        "Reacciones": 76,
+        "Compostura": 72,
+        "Posicionamiento": 74,
+        "Decisiones": 70,
+        "Agresividad": 55
+      },
+      "goalkeeping": {
+        "Estirada": 70,
+        "Blocaje": 71,
+        "Saque": 65,
+        "Colocación": 69,
+        "Reflejos": 72
+      }
+    }
+  },
+  {
+    "id": "salomon-rondon",
+    "name": "Salomón Rondón",
+    "club": "Pachuca",
+    "nationality": "Venezuela",
+    "league": "Liga MX · México",
+    "position": "DEL",
+    "role": "DC",
+    "birthDate": "1989-09-16",
+    "heightCm": 186,
+    "foot": "derecho",
+    "ovr": 75,
+    "pot": 75,
+    "outsideFC": false,
+    "source": "https://tuzos.com.mx/jugadores/salomon-rondon/",
+    "fcSource": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/salomon-rondon/189250",
+    "stats": {
+      "pace": 77,
+      "shooting": 82,
+      "passing": 70,
+      "dribbling": 81,
+      "defending": 45,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 79,
+        "Regate": 81,
+        "Pase corto": 70,
+        "Pase largo": 63,
+        "Centros": 60,
+        "Finalización": 85,
+        "Potencia de tiro": 80,
+        "Tiro lejano": 73,
+        "Cabeceo": 78,
+        "Entradas": 45
+      },
+      "physical": {
+        "Aceleración": 79,
+        "Velocidad": 78,
+        "Agilidad": 76,
+        "Equilibrio": 74,
+        "Resistencia": 70,
+        "Fuerza": 77,
+        "Salto": 76
+      },
+      "mental": {
+        "Visión": 70,
+        "Anticipación": 68,
+        "Reacciones": 77,
+        "Compostura": 78,
+        "Posicionamiento": 81,
+        "Decisiones": 75,
+        "Agresividad": 70
+      }
+    }
+  },
+  {
+    "id": "keylor-navas",
+    "name": "Keylor Navas",
+    "club": "Pumas",
+    "nationality": "Costa Rica",
+    "league": "Liga MX · México",
+    "position": "POR",
+    "role": "POR",
+    "birthDate": "1986-12-15",
+    "heightCm": 185,
+    "foot": "derecho",
+    "ovr": 80,
+    "pot": 80,
+    "outsideFC": false,
+    "source": "https://pumas.mx/pumas/jugador/484",
+    "fcSource": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/keylor-navas/193041",
+    "stats": {
+      "pace": 50,
+      "shooting": 20,
+      "passing": 55,
+      "dribbling": 35,
+      "defending": 25,
+      "physical": 70
+    },
+    "attributes": {
+      "technical": {
+        "Control de balón": 62,
+        "Regate": 53,
+        "Pase corto": 63,
+        "Pase largo": 65,
+        "Centros": 55,
+        "Finalización": 35,
+        "Potencia de tiro": 60,
+        "Tiro lejano": 35,
+        "Cabeceo": 50,
+        "Entradas": 35
+      },
+      "physical": {
+        "Aceleración": 55,
+        "Velocidad": 56,
+        "Agilidad": 64,
+        "Equilibrio": 62,
+        "Resistencia": 67,
+        "Fuerza": 82,
+        "Salto": 84
+      },
+      "mental": {
+        "Visión": 70,
+        "Anticipación": 80,
+        "Reacciones": 85,
+        "Compostura": 81,
+        "Posicionamiento": 83,
+        "Decisiones": 79,
+        "Agresividad": 64
+      },
+      "goalkeeping": {
+        "Estirada": 79,
+        "Blocaje": 80,
+        "Saque": 74,
+        "Colocación": 78,
+        "Reflejos": 81
       }
     }
   }

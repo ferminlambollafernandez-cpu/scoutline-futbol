@@ -2,6 +2,12 @@
 
 Base de jugadores de fútbol en HTML, CSS y JavaScript puro. Los archivos se sirven juntos, sin instalación ni proceso de compilación.
 
+## Cobertura de ligas
+
+La base incluye perfiles de la Copa de Primera de Paraguay, Primera Nacional de Argentina, Série B de Brasil, LigaPro de Ecuador, Liga BetPlay de Colombia, Liga 1 de Perú, División Profesional de Bolivia y Liga MX, además de la Premier League. La referencia de clubes y competiciones es la temporada 2026. Los ascensos, descensos y transferencias posteriores pueden cambiarla.
+
+El filtro de liga se genera automáticamente a partir de `league`. En `outsideFC`, usa `false` para presencia documentada en FC 27, `true` para un candidato fuera de FC y `null` para estado sin verificar. Las fichas enlazan a sus fuentes de perfil cuando están disponibles. Las puntuaciones y los atributos son estimaciones editoriales, sin relación oficial con EA.
+
 ## Publicar en GitHub Pages
 
 1. Crea un repositorio público y sube el contenido de esta carpeta a la raíz de la rama `main`.
