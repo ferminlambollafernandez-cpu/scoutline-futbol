@@ -137,7 +137,7 @@ $('detail').addEventListener('click', e => {
   }
 });
 // fetch requiere HTTP. GitHub Pages sirve el archivo desde la misma ruta.
-fetch('./players.json').then(response => {
+fetch('./players.json?v=2', {cache:'no-store'}).then(response => {
   if (!response.ok) throw new Error('HTTP ' + response.status);
   return response.json();
 }).then(data => {
